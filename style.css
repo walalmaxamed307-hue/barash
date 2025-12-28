@@ -1,0 +1,63 @@
+body{ 
+    margin:0;
+    padding:outo,0;
+    background-color: antiquewhite;
+}
+header{ 
+    margin:0px;
+    padding:auto,10px;
+    text-align: center;
+}
+
+nav a{ 
+    margin:0,30px;
+    padding:5px;
+    text-decoration: underline;
+    color: blue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+}
+h1{ 
+    margin: 0%;
+    padding: 0%;
+    color: blue;
+    font-size:bold ;
+    text-decoration: solid;
+    text-decoration: underline;
+}
+nav a:hover{ 
+    background-color: aqua;
+}
+form{ 
+    margin: 0%;
+    padding: 0%;
+    display:inline;
+    
+}
+h2{ 
+    margin: 0%;
+    padding: 0%;
+    color: #ff0000;
+    font-size:bold ;
+    text-decoration: solid;
+}
+h3{ 
+    margin: 0%;
+    padding: 0%;
+    color: blue;
+    font-size:bold;
+    text-decoration: solid;
+    text-decoration: underline;
+}
+SECTION P{
+    font-size: larger;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+section img{
+    background-color: aliceblue;
+    margin: 0%;
+    padding: 0%;
+    width:1300px;
+    
+    }
